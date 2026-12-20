@@ -76,25 +76,25 @@ We accept donations in cryptocurrency because it can reach us from anywhere in t
 ### ₿ Bitcoin (BTC)
 
 ```
-<YOUR_BTC_ADDRESS>
+bc1qenl2tfyvp6dc0hrvm8w8hywfjntpyw9yykp7d8
 ```
 
 ### Ξ Ethereum (ETH)
 
 ```
-<YOUR_ETH_ADDRESS>
+0xFD9e0De752f9B609Ab522C3d424eC32fDa77046A
 ```
 
 ### ₮ Tether (USDT)
 
 **TRC-20 (Tron):**
 ```
-<YOUR_USDT_TRC20_ADDRESS>
+TYUSoWNj4RkJvPGGJttpRAYZ4HXg9aBJyb
 ```
 
 **ERC-20 (Ethereum):**
 ```
-<YOUR_USDT_ERC20_ADDRESS>
+0xFD9e0De752f9B609Ab522C3d424eC32fDa77046A
 ```
 
 > ⚠️ **Please double-check the address before sending.** Crypto transfers cannot be reversed.
