@@ -131,6 +131,8 @@ Trust is the most valuable thing we can own. So we promise:
 
 ## 📬 Contact
 
+- 🌐 Website: [dropincome.github.io/website](https://dropincome.github.io/website/)
+- 𝕏 X: [@onionvuln](https://x.com/onionvuln)
 - 🐙 GitHub: [github.com/dropincome](https://github.com/dropincome)
 - 📣 Open an issue in any of our repositories
 
